@@ -12,6 +12,7 @@
 <p align="center">
   <a href="README.zh-CN.md">简体中文文档</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="#screenshots">Screenshots</a> ·
   <a href="#features">Features</a> ·
   <a href="#build-from-source">Build from Source</a> ·
   <a href="#roadmap">Roadmap</a> ·
@@ -21,6 +22,41 @@
 ---
 
 **BerryDock** is a lightweight, zero-dependency SwiftUI desktop app built specifically for modern macOS (Apple Silicon & Intel, macOS 14+) to manage rooted **BlackBerry 10 (QNX)** devices over Wi-Fi — without Windows PCs, legacy BlackBerry Link drivers, or typing long commands on the phone's physical keyboard.
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/files.png" alt="BerryDock File Manager" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>App Center (Installed Apps &amp; Process Control)</strong><br/>
+      <img src="assets/screenshots/apps.png" alt="BerryDock App Center" />
+    </td>
+    <td width="50%">
+      <strong>BerryCore qpkg Package Store</strong><br/>
+      <img src="assets/screenshots/qpkg.png" alt="BerryDock qpkg Store" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Interactive PTY Terminal &amp; Terminal.app Launcher</strong><br/>
+      <img src="assets/screenshots/terminal.png" alt="BerryDock Interactive Terminal" />
+    </td>
+    <td width="50%">
+      <strong>Device Status, NVRAM Backup &amp; AutoRoot Flags</strong><br/>
+      <img src="assets/screenshots/device.png" alt="BerryDock Device and AutoRoot" />
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Bilingual Settings UI (English / 简体中文 live switch)</strong></summary>
+  <br/>
+  <img src="assets/screenshots/settings-zh.png" alt="BerryDock Bilingual Settings" width="100%" />
+</details>
 
 ## Features
 

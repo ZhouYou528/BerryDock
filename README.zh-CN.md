@@ -12,6 +12,7 @@
 <p align="center">
   <a href="README.md">English README</a> ·
   <a href="CHANGELOG.md">更新日志</a> ·
+  <a href="#界面预览">界面预览</a> ·
   <a href="#核心功能">核心功能</a> ·
   <a href="#从源码编译">从源码编译</a> ·
   <a href="#路线图">路线图</a> ·
@@ -21,6 +22,40 @@
 ---
 
 **BerryDock** 是一款专为现代 macOS（Apple Silicon / Intel，macOS 14+）打造的纯 SwiftUI 原生桌面工具，零第三方依赖、无需 Windows 电脑、无需老旧黑莓 USB 驱动，让你在 Mac 上通过局域网完成绝大部分 BlackBerry 10 的日常管理与命令行操作。
+
+## 界面预览
+
+<p align="center">
+  <img src="assets/screenshots/files.png" alt="BerryDock 文件管理" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>应用中心（已安装应用与进程管理）</strong><br/>
+      <img src="assets/screenshots/apps.png" alt="BerryDock 应用中心" />
+    </td>
+    <td width="50%">
+      <strong>BerryCore qpkg 图形化软件商店</strong><br/>
+      <img src="assets/screenshots/qpkg.png" alt="BerryDock qpkg 商店" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>交互式 PTY 终端 + 原生终端弹出</strong><br/>
+      <img src="assets/screenshots/terminal.png" alt="BerryDock 交互终端" />
+    </td>
+    <td width="50%">
+      <strong>设备状态、NVRAM 备份与 AutoRoot 开关</strong><br/>
+      <img src="assets/screenshots/device.png" alt="BerryDock 设备与 Root" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>应用设置与实时中英文双语切换（无需重启）</strong><br/>
+  <img src="assets/screenshots/settings-zh.png" alt="BerryDock 中英文双语设置" width="100%" />
+</p>
 
 ## 核心功能
 
