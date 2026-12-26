@@ -1,0 +1,11 @@
+build/
+*.app/
+*.dmg
+*.iconset/
+.DS_Store
+*.swp
+*~
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
