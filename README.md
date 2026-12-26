@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="README.zh-CN.md">简体中文文档</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
   <a href="#features">Features</a> ·
   <a href="#build-from-source">Build from Source</a> ·
   <a href="#roadmap">Roadmap</a> ·

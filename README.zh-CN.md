@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="README.md">English README</a> ·
+  <a href="CHANGELOG.md">更新日志</a> ·
   <a href="#核心功能">核心功能</a> ·
   <a href="#从源码编译">从源码编译</a> ·
   <a href="#路线图">路线图</a> ·
